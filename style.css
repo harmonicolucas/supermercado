@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f3efe8;
+  color: #1c1915;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+main {
+  width: min(760px, calc(100% - 32px));
+  margin: 24px auto 48px;
+}
+
+header, section, li {
+  background: #fffcf8;
+  border: 1px solid #e4ddd2;
+  border-radius: 8px;
+}
+
+header, section { padding: 16px; margin-bottom: 16px; }
+
+h1, h2 { margin: 0 0 12px; }
+label { display: block; }
+input, button {
+  font: inherit;
+  border-radius: 8px;
+  border: 1px solid #cfc6ba;
+}
+input { width: 100%; margin-top: 6px; padding: 10px; }
+button {
+  background: #1f3d34;
+  color: #fffcf8;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.45; cursor: default; }
+
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+}
+small { color: #6b645c; width: 100%; }
+#message { min-height: 1.2em; color: #8a3b2c; }
