@@ -4,3 +4,4 @@
 - 2022-05-09: Tirar uma linha do carrinho.
 - 2022-05-10: Mostrar o carrinho vazio.
 - 2022-05-11: Rever o stock depois de cada venda.
+- 2022-05-13: Ajustar o botao de adicionar.
