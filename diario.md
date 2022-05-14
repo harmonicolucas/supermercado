@@ -6,3 +6,4 @@
 - 2022-05-11: Rever o stock depois de cada venda.
 - 2022-05-13: Ajustar o botao de adicionar.
 - 2022-05-13: Revisao do mesmo dia.
+- 2022-05-14: Listar os produtos e o preco (14/05/2022).
