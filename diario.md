@@ -9,3 +9,4 @@
 - 2022-05-14: Listar os produtos e o preco (14/05/2022).
 - 2022-05-15: Somar o carrinho em meticais (15/05/2022).
 - 2022-05-16: Impedir a venda alem do stock (16/05/2022).
+- 2022-05-18: Procurar pelo nome do produto (18/05/2022).
