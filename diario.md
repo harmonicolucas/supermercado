@@ -23,3 +23,4 @@
 - 2022-06-09: Mostrar o carrinho vazio (09/06/2022).
 - 2022-06-10: Rever o stock depois de cada venda (10/06/2022).
 - 2022-06-13: Ajustar o botao de adicionar (13/06/2022).
+- 2022-06-13: Revisao do mesmo dia.
