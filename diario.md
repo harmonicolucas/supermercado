@@ -25,3 +25,4 @@
 - 2022-06-13: Ajustar o botao de adicionar (13/06/2022).
 - 2022-06-13: Revisao do mesmo dia.
 - 2022-06-14: Listar os produtos e o preco (14/06/2022).
+- 2022-06-15: Somar o carrinho em meticais (15/06/2022).
