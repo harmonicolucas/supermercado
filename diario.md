@@ -27,3 +27,4 @@
 - 2022-06-14: Listar os produtos e o preco (14/06/2022).
 - 2022-06-15: Somar o carrinho em meticais (15/06/2022).
 - 2022-06-16: Impedir a venda alem do stock (16/06/2022).
+- 2022-06-22: Procurar pelo nome do produto (22/06/2022).
