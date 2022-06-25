@@ -29,3 +29,4 @@
 - 2022-06-16: Impedir a venda alem do stock (16/06/2022).
 - 2022-06-22: Procurar pelo nome do produto (22/06/2022).
 - 2022-06-24: Tirar uma linha do carrinho (24/06/2022).
+- 2022-06-25: Mostrar o carrinho vazio (25/06/2022).
