@@ -30,3 +30,4 @@
 - 2022-06-22: Procurar pelo nome do produto (22/06/2022).
 - 2022-06-24: Tirar uma linha do carrinho (24/06/2022).
 - 2022-06-25: Mostrar o carrinho vazio (25/06/2022).
+- 2022-06-26: Rever o stock depois de cada venda (26/06/2022).
