@@ -49,3 +49,4 @@
 - 2022-07-25: Tirar uma linha do carrinho (25/07/2022).
 - 2022-07-27: Mostrar o carrinho vazio (27/07/2022).
 - 2022-07-28: Rever o stock depois de cada venda (28/07/2022).
+- 2022-07-31: Ajustar o botao de adicionar (31/07/2022).
