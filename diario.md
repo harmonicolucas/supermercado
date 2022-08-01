@@ -51,3 +51,4 @@
 - 2022-07-28: Rever o stock depois de cada venda (28/07/2022).
 - 2022-07-31: Ajustar o botao de adicionar (31/07/2022).
 - 2022-07-31: Revisao do mesmo dia.
+- 2022-08-01: Listar os produtos e o preco (01/08/2022).
