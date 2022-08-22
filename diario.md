@@ -64,3 +64,4 @@
 - 2022-08-19: Somar o carrinho em meticais (19/08/2022).
 - 2022-08-20: Impedir a venda alem do stock (20/08/2022).
 - 2022-08-21: Procurar pelo nome do produto (21/08/2022).
+- 2022-08-22: Tirar uma linha do carrinho (22/08/2022).
