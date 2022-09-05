@@ -72,3 +72,4 @@
 - 2022-09-01: Listar os produtos e o preco (01/09/2022).
 - 2022-09-02: Somar o carrinho em meticais (02/09/2022).
 - 2022-09-03: Impedir a venda alem do stock (03/09/2022).
+- 2022-09-05: Procurar pelo nome do produto (05/09/2022).
