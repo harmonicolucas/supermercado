@@ -84,3 +84,4 @@
 - 2022-09-20: Procurar pelo nome do produto (20/09/2022).
 - 2022-09-21: Tirar uma linha do carrinho (21/09/2022).
 - 2022-09-26: Mostrar o carrinho vazio (26/09/2022).
+- 2022-09-27: Rever o stock depois de cada venda (27/09/2022).
