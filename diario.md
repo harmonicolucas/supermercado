@@ -88,3 +88,4 @@
 - 2022-09-28: Ajustar o botao de adicionar (28/09/2022).
 - 2022-09-28: Revisao do mesmo dia.
 - 2022-10-01: Listar os produtos e o preco (01/10/2022).
+- 2022-10-03: Somar o carrinho em meticais (03/10/2022).
