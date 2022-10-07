@@ -91,3 +91,4 @@
 - 2022-10-03: Somar o carrinho em meticais (03/10/2022).
 - 2022-10-04: Impedir a venda alem do stock (04/10/2022).
 - 2022-10-05: Procurar pelo nome do produto (05/10/2022).
+- 2022-10-07: Tirar uma linha do carrinho (07/10/2022).
