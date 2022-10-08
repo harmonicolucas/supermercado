@@ -92,3 +92,4 @@
 - 2022-10-04: Impedir a venda alem do stock (04/10/2022).
 - 2022-10-05: Procurar pelo nome do produto (05/10/2022).
 - 2022-10-07: Tirar uma linha do carrinho (07/10/2022).
+- 2022-10-08: Mostrar o carrinho vazio (08/10/2022).
