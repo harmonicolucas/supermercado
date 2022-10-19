@@ -96,3 +96,4 @@
 - 2022-10-11: Rever o stock depois de cada venda (11/10/2022).
 - 2022-10-14: Ajustar o botao de adicionar (14/10/2022).
 - 2022-10-14: Revisao do mesmo dia.
+- 2022-10-19: Listar os produtos e o preco (19/10/2022).
