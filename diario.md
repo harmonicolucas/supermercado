@@ -122,3 +122,4 @@
 - 2022-11-25: Mostrar o carrinho vazio (25/11/2022).
 - 2022-11-28: Rever o stock depois de cada venda (28/11/2022).
 - 2022-11-29: Ajustar o botao de adicionar (29/11/2022).
+- 2022-11-29: Revisao do mesmo dia.
