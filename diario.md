@@ -129,3 +129,4 @@
 - 2022-12-09: Procurar pelo nome do produto (09/12/2022).
 - 2022-12-10: Tirar uma linha do carrinho (10/12/2022).
 - 2022-12-12: Mostrar o carrinho vazio (12/12/2022).
+- 2022-12-13: Rever o stock depois de cada venda (13/12/2022).
