@@ -134,3 +134,4 @@
 - 2022-12-15: Revisao do mesmo dia.
 - 2022-12-19: Listar os produtos e o preco (19/12/2022).
 - 2022-12-20: Somar o carrinho em meticais (20/12/2022).
+- 2022-12-25: Impedir a venda alem do stock (25/12/2022).
