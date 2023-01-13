@@ -138,3 +138,4 @@
 - 2022-12-30: Procurar pelo nome do produto (30/12/2022).
 - 2023-01-05: Tirar uma linha do carrinho (05/01/2023).
 - 2023-01-12: Mostrar o carrinho vazio (12/01/2023).
+- 2023-01-13: Rever o stock depois de cada venda (13/01/2023).
