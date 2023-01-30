@@ -150,3 +150,4 @@
 - 2023-01-27: Rever o stock depois de cada venda (27/01/2023).
 - 2023-01-28: Ajustar o botao de adicionar (28/01/2023).
 - 2023-01-28: Revisao do mesmo dia.
+- 2023-01-30: Listar os produtos e o preco (30/01/2023).
