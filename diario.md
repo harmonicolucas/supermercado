@@ -153,3 +153,4 @@
 - 2023-01-30: Listar os produtos e o preco (30/01/2023).
 - 2023-01-31: Somar o carrinho em meticais (31/01/2023).
 - 2023-02-02: Impedir a venda alem do stock (02/02/2023).
+- 2023-02-03: Procurar pelo nome do produto (03/02/2023).
