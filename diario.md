@@ -164,3 +164,4 @@
 - 2023-02-21: Impedir a venda alem do stock (21/02/2023).
 - 2023-02-24: Procurar pelo nome do produto (24/02/2023).
 - 2023-02-27: Tirar uma linha do carrinho (27/02/2023).
+- 2023-03-01: Mostrar o carrinho vazio (01/03/2023).
