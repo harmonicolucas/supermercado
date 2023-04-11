@@ -183,3 +183,4 @@
 - 2023-04-04: Procurar pelo nome do produto (04/04/2023).
 - 2023-04-06: Tirar uma linha do carrinho (06/04/2023).
 - 2023-04-08: Mostrar o carrinho vazio (08/04/2023).
+- 2023-04-11: Rever o stock depois de cada venda (11/04/2023).
