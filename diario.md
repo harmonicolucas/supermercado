@@ -185,3 +185,4 @@
 - 2023-04-08: Mostrar o carrinho vazio (08/04/2023).
 - 2023-04-11: Rever o stock depois de cada venda (11/04/2023).
 - 2023-04-12: Ajustar o botao de adicionar (12/04/2023).
+- 2023-04-12: Revisao do mesmo dia.
