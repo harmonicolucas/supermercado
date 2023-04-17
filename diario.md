@@ -188,3 +188,4 @@
 - 2023-04-12: Revisao do mesmo dia.
 - 2023-04-14: Listar os produtos e o preco (14/04/2023).
 - 2023-04-16: Somar o carrinho em meticais (16/04/2023).
+- 2023-04-17: Impedir a venda alem do stock (17/04/2023).
