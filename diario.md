@@ -211,3 +211,4 @@
 - 2023-05-25: Tirar uma linha do carrinho (25/05/2023).
 - 2023-05-26: Mostrar o carrinho vazio (26/05/2023).
 - 2023-06-01: Rever o stock depois de cada venda (01/06/2023).
+- 2023-06-05: Ajustar o botao de adicionar (05/06/2023).
