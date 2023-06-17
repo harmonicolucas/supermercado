@@ -216,3 +216,4 @@
 - 2023-06-07: Listar os produtos e o preco (07/06/2023).
 - 2023-06-12: Somar o carrinho em meticais (12/06/2023).
 - 2023-06-13: Impedir a venda alem do stock (13/06/2023).
+- 2023-06-17: Procurar pelo nome do produto (17/06/2023).
