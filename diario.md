@@ -232,3 +232,4 @@
 - 2023-07-12: Ajustar o botao de adicionar (12/07/2023).
 - 2023-07-12: Revisao do mesmo dia.
 - 2023-07-17: Listar os produtos e o preco (17/07/2023).
+- 2023-07-20: Somar o carrinho em meticais (20/07/2023).
