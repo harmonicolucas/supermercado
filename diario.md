@@ -233,3 +233,4 @@
 - 2023-07-12: Revisao do mesmo dia.
 - 2023-07-17: Listar os produtos e o preco (17/07/2023).
 - 2023-07-20: Somar o carrinho em meticais (20/07/2023).
+- 2023-07-23: Impedir a venda alem do stock (23/07/2023).
