@@ -244,3 +244,4 @@
 - 2023-08-09: Somar o carrinho em meticais (09/08/2023).
 - 2023-08-15: Impedir a venda alem do stock (15/08/2023).
 - 2023-08-16: Procurar pelo nome do produto (16/08/2023).
+- 2023-08-17: Tirar uma linha do carrinho (17/08/2023).
