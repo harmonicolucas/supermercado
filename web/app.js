@@ -2,10 +2,9 @@ var shop = createShop(CATALOG);
 var message = document.getElementById("message");
 
 function render() {
-  var query = document.getElementById("q").value;
   var products = document.getElementById("products");
   products.textContent = "";
-  searchProducts(shop, query).forEach(function (product) {
+  searchProducts(shop, document.getElementById("q").value).forEach(function (product) {
     var item = document.createElement("li");
     var name = document.createElement("span");
     name.textContent = product.name + " · " + meticais(product.price);
@@ -46,6 +45,20 @@ function render() {
     cart.appendChild(item);
   });
   document.getElementById("total").textContent = "Total: " + meticais(total(shop));
+
+  var low = document.getElementById("low");
+  low.textContent = "";
+  var alerts = stockBaixo(shop, 3);
+  if (alerts.length === 0) {
+    var none = document.createElement("li");
+    none.textContent = "Nenhum produto no limite.";
+    low.appendChild(none);
+  }
+  alerts.forEach(function (item) {
+    var row = document.createElement("li");
+    row.textContent = item.name + ": " + item.restante + " restante(s)";
+    low.appendChild(row);
+  });
 }
 
 document.getElementById("q").addEventListener("input", render);
